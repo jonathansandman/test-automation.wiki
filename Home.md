@@ -1,5 +1,3 @@
-# Welcome to the test-automation wiki!
-
 ## Quick reference
 ### Unit testing resources
 * [Unit testing in Visual Studio](https://learn.microsoft.com/en-us/visualstudio/test/unit-test-your-code)
