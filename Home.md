@@ -18,3 +18,4 @@ For example, you could integrate pluginval into your build/CI process. This woul
 ## Quick reference
 ### Plug-in test automation resources
 * [pluginval](https://github.com/Tracktion/pluginval) (cross-platform plugin validator and tester application)
+* [auval](https://developer.apple.com/library/archive/documentation/MusicAudio/Conceptual/AudioUnitProgrammingGuide/Tutorial-BuildingASimpleEffectUnitWithAGenericView/Tutorial-BuildingASimpleEffectUnitWithAGenericView.html#//apple_ref/doc/uid/TP40003278-CH5-SW63) (validates audio units, outputting a test log with results and a “pass” or "fail” indication)
