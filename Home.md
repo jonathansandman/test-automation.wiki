@@ -1,5 +1,10 @@
 # Welcome to the test-automation wiki!
 
+## Quick reference
+### Plug-in test automation resources
+* [pluginval](https://github.com/Tracktion/pluginval) (cross-platform plugin validator and tester application)
+* [auval](https://developer.apple.com/library/archive/documentation/MusicAudio/Conceptual/AudioUnitProgrammingGuide/Tutorial-BuildingASimpleEffectUnitWithAGenericView/Tutorial-BuildingASimpleEffectUnitWithAGenericView.html#//apple_ref/doc/uid/TP40003278-CH5-SW63) (validates audio units, outputting a test log with results and a “pass” or "fail” indication)
+
 ## Hints and tips
 ### Test early and often
 You should test at at the earliest opportunity! Here is a typical software development cycle before release:
@@ -14,8 +19,3 @@ You might think that testing primarily happens during the 'Test' phase. This doe
 * (4) Test (Integration Testing, End-to-End Testing)
 
 For example, you could integrate pluginval into your build/CI process. This would automatically validate plug-ins before they reach Integration and End-to-end testing.
-
-## Quick reference
-### Plug-in test automation resources
-* [pluginval](https://github.com/Tracktion/pluginval) (cross-platform plugin validator and tester application)
-* [auval](https://developer.apple.com/library/archive/documentation/MusicAudio/Conceptual/AudioUnitProgrammingGuide/Tutorial-BuildingASimpleEffectUnitWithAGenericView/Tutorial-BuildingASimpleEffectUnitWithAGenericView.html#//apple_ref/doc/uid/TP40003278-CH5-SW63) (validates audio units, outputting a test log with results and a “pass” or "fail” indication)
