@@ -1,11 +1,11 @@
 # Welcome to the test-automation wiki!
 
 ## Quick reference
+### Unit testing resources
+* [Unit testing in Visual Studio](https://learn.microsoft.com/en-us/visualstudio/test/unit-test-your-code)
 ### Plug-in test automation resources
 * [pluginval](https://github.com/Tracktion/pluginval) (cross-platform plugin validator and tester application)
 * [auval](https://developer.apple.com/library/archive/documentation/MusicAudio/Conceptual/AudioUnitProgrammingGuide/Tutorial-BuildingASimpleEffectUnitWithAGenericView/Tutorial-BuildingASimpleEffectUnitWithAGenericView.html#//apple_ref/doc/uid/TP40003278-CH5-SW63) (validates audio units, outputting a test log with results and a “pass” or "fail” indication)
-### Unit testing resources
-* [Unit testing in Visual Studio](https://learn.microsoft.com/en-us/visualstudio/test/unit-test-your-code)
 
 ## Hints and tips
 ### Test early and often
