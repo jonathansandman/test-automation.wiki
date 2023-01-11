@@ -11,7 +11,7 @@ You should test at at the earliest opportunity! Here is a typical software devel
 
 > (1) Plan → (2) Code → (3) Build → (4) Test
 
-You might think that testing primarily happens during the 'Test' phase. This doesn't have to be the case! You can test your product during the Plan, Code and Build phases too. Here are some types of testing that you might perform at each of these development test. Here are some examples:
+You might think that testing primarily happens during the 'Test' phase. This doesn't have to be the case! You can test your product during the Plan, Code and Build phases too. Here are some types of testing that you might perform at each of these phases. Here are some examples:
 
 * (1) Plan (Prototype Testing)
 * (2) Code (Unit Testing)
